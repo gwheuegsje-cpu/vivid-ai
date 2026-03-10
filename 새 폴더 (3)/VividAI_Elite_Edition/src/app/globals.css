@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #f8f9fa;
+  --primary: #7B2CBF;
+  --primary-glow: rgba(123, 44, 191, 0.4);
+  --accent: #00E5FF;
+  --accent-glow: rgba(0, 229, 255, 0.3);
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --card-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar for a premium look */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+
+  .neon-glow {
+    filter: drop-shadow(0 0 10px var(--accent-glow));
+  }
+
+  .purple-glow {
+    filter: drop-shadow(0 0 15px var(--primary-glow));
+  }
+}
